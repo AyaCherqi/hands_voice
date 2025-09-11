@@ -1,6 +1,13 @@
 # hands_voice: Sign Language to Emotion-Aware Speech System
 
-## Introduction: Why Multimodality?
+## Problem Statement
+Sign language translators often stop at sign-to-text or sign-to-speech conversion. However, traditional speech synthesis is flat and emotionless, which can cause misunderstandings or fail to capture the intent and feeling of the signer.
+For example:
+- Saying “I need help” in a sad tone vs. angry tone conveys different urgency.
+- Saying “I’m fine” in a cheerful tone vs. tired tone changes the meaning entirely.
+Thus, there is a **gap** in current solutions: how to preserve emotions when converting sign language to speech.
+
+## Why Multimodality?
 Human communication is inherently multimodal: we use gestures, text, voice, and emotions together. In assistive technologies, however, most systems rely only on one modality (e.g., just text or just speech). This creates limitations, especially for accessibility solutions aimed at the deaf and hard-of-hearing community.
 ### Our project explores multimodality by combining:
 - Vision (sign language input)
@@ -8,13 +15,6 @@ Human communication is inherently multimodal: we use gestures, text, voice, and 
 - Emotion/Tone (voice style transfer)
 - Audio (text-to-toned speech)
 This allows not only translating sign language into text and speech, but also ensuring the spoken output carries the correct emotional tone.
-
-## Problem Statement
-Sign language translators often stop at sign-to-text or sign-to-speech conversion. However, traditional speech synthesis is flat and emotionless, which can cause misunderstandings or fail to capture the intent and feeling of the signer.
-For example:
-- Saying “I need help” in a sad tone vs. angry tone conveys different urgency.
-- Saying “I’m fine” in a cheerful tone vs. tired tone changes the meaning entirely.
-Thus, there is a **gap** in current solutions: how to preserve emotions when converting sign language to speech.
 
 ## Proposed Methodology
 <img width="6088" height="2136" alt="Image" src="https://github.com/user-attachments/assets/628102fc-1d52-4fca-9a23-666315e317c5" />
@@ -38,11 +38,4 @@ Steps:
 ********************
 
 ## Repository Structure
-'''
-├── data/               # Sign language datasets or collected samples
-├── models/             # Trained sign recognition models
-├── app.py              # Main application
-├── static/             # Assets (emojis, icons, voice references)
-├── requirements.txt    # Dependencies
-└── README.md           # Project documentation
-'''
+<pre> ```bash ├── data/ # Sign language datasets or collected samples ├── models/ # Trained sign recognition models ├── app.py # Main application ├── static/ # Assets (emojis, icons, voice references) ├── requirements.txt # Dependencies └── README.md # Project documentation ``` </pre>
