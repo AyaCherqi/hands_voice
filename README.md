@@ -12,8 +12,8 @@ Human communication is inherently multimodal: we use gestures, text, voice, and 
 ### Our project explores multimodality by combining:
 - Vision (sign language input)
 - Text (intermediate representation)
-- Emotion/Tone (voice style transfer)
-- Audio (text-to-toned speech)
+- Prompt-based emotion control (using Gemini for flexible conditioning)
+- Audio (emotion-aware text-to-speech output)
 This allows not only translating sign language into text and speech, but also ensuring the spoken output carries the correct emotional tone.
 
 ## Proposed Methodology
@@ -26,20 +26,26 @@ Steps:
    - Recognize gestures using a trained model.  
    - Convert gestures into text output.
    
-2. Emotion Selection with Voice Reference  
-   - The user selects an emoji representing an emotion (e.g., happy, sad, scared).  
-   - Each emoji is linked to a short voice reference that carries the tone.  
-   - The system extracts tone features (pitch, energy, rhythm).
-   
-3. Text-to-Speech (Conditioned on Emotion)
-   - The recognized text is passed into a TTS model.  
-   - The text-to-speech is conditioned by the emotion reference voice sample, ensuring the output is consistent with the chosen tone.
-     
-4. Speech Output with Emotion
-   - The final speech sounds natural and expressive, reflecting both the signer’s words and intended emotion.  
+2. Emotion Selection via Prompt (Gemini)
+   - The user now inputs an emotion as a text prompt (e.g., “sad tone”, “angry tone”, “excited tone”).
+   - Gemini processes the prompt to extract stylistic features (tone descriptors, intensity, speaking style). 
+
+3. Text-to-Speech (Gemini + TTS Model)
+   - The recognized text + emotion prompt is passed into Gemini again to generate an emotion-conditioned instruction.
+   - This instruction is fed into a TTS model (e.g., Google Cloud TTS), which adapts pitch, energy, and rhythm according to Gemini’s conditioning.
+
+4. Emotion-Aware Speech Output
+   - The final speech is natural, expressive, and consistent with the signer’s intended meaning.
+   - The pipeline ensures both linguistic content (from sign) and emotional intent (from prompt) are preserved.
 
 
 ## Proposed Models & Tools
+- Sign Recognition (Video → Text): Gemini processes video frames to recognize sign language gestures and directly converts them into text.
+- Prompt-based Emotion Conditioning: Gemini interprets natural language prompts (e.g., “sad tone”, “excited tone”) to control the emotion and style of the generated speech.
+- Text-to-Speech (Text → Audio with Tone): Gemini generates expressive speech where pitch, rhythm, and energy are adapted to match the chosen emotion or style.
+- Multi-language Capability: Gemini supports multilingual input and output, enabling both sign-to-text and text-to-speech across multiple languages.
+- Unified Framework: Using Gemini for all steps ensures a single, integrated pipeline instead of relying on multiple separate models.
+- Deployment & Integration: A lightweight Flask interface connects video input and text prompts with Gemini’s outputs for real-time accessibility
 ...................................
 
 ## Repository Structure
