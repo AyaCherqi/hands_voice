@@ -7,6 +7,22 @@ For example:
 - Saying “I’m fine” in a cheerful tone vs. tired tone changes the meaning entirely.
 Thus, there is a **gap** in current solutions: how to preserve emotions when converting sign language to speech.
 
+## Related Work
+
+HandsVoice builds on prior advances in sign language translation (SLT) and expressive speech synthesis. Foundational projects like the [MyVoice model](https://www.ischool.berkeley.edu/projects/2022/myvoice-machine-translation-american-sign-language) and the [Kinect Sign Language Translator](https://www.microsoft.com/en-us/research/blog/kinect-sign-language-translator-part-1/) converted gestures into text or basic speech. More recent work, such as [sign.mt](https://sign.mt/?lang=en), focused on modular translation pipelines and visual avatars.  
+
+While these projects improved accessibility, they largely ignored emotional expression. HandsVoice fills this gap by generating speech that preserves both linguistic content and the intended emotional tone, moving toward truly expressive assistive communication.
+
+
+## Project Comparison
+
+| Project | Primary Functionality | Core Methodology | Emotion Handling | Key Strength |
+|---------|---------------------|-----------------|-----------------|-------------|
+| HandsVoice | Sign-to-Emotion-Aware Speech | Multimodal Pipeline (Gemini) | Explicit user prompting | Preserves emotional intent |
+| sign.mt | Bi-directional Sign-to-Avatar | Modular Pipeline (open-source models) | None | Multilingual/offline capability |
+| MyVoice | Sign-to-Text Captioning | End-to-End Vision Model | None | Generates captions for paragraphs |
+| Kinect Sign Translator | Reciprocal Sign-to-Speech/Text | 3D Motion Sensor | Tracked but not used for speech | Enables reciprocal communication |
+
 ## Why Multimodality?
 Human communication is inherently multimodal: we use gestures, text, voice, and emotions together. In assistive technologies, however, most systems rely only on one modality (e.g., just text or just speech). This creates limitations, especially for accessibility solutions aimed at the deaf and hard-of-hearing community.
 ### Our project explores multimodality by combining:
@@ -47,21 +63,10 @@ Steps:
 - Unified Framework: Using Gemini for all steps ensures a single, integrated pipeline instead of relying on multiple separate models.
 - Deployment & Integration: A lightweight Flask interface connects video input and text prompts with Gemini’s outputs for real-time accessibility. 
 
-## Related Work
-
-HandsVoice builds on prior advances in sign language translation (SLT) and expressive speech synthesis. Foundational projects like the [MyVoice model](https://www.ischool.berkeley.edu/projects/2022/myvoice-machine-translation-american-sign-language) and the [Kinect Sign Language Translator](https://www.microsoft.com/en-us/research/blog/kinect-sign-language-translator-part-1/) converted gestures into text or basic speech. More recent work, such as [sign.mt](https://sign.mt/?lang=en), focused on modular translation pipelines and visual avatars.  
-
-While these projects improved accessibility, they largely ignored emotional expression. HandsVoice fills this gap by generating speech that preserves both linguistic content and the intended emotional tone, moving toward truly expressive assistive communication.
+## Demo
+<img width="572" height="368" alt="Image" src="https://github.com/user-attachments/assets/b9bb8871-a5d6-4360-a1ac-66b719f1c6bf" />
 
 
-## Project Comparison
-
-| Project | Primary Functionality | Core Methodology | Emotion Handling | Key Strength |
-|---------|---------------------|-----------------|-----------------|-------------|
-| HandsVoice | Sign-to-Emotion-Aware Speech | Multimodal Pipeline (Gemini) | Explicit user prompting | Preserves emotional intent |
-| sign.mt | Bi-directional Sign-to-Avatar | Modular Pipeline (open-source models) | None | Multilingual/offline capability |
-| MyVoice | Sign-to-Text Captioning | End-to-End Vision Model | None | Generates captions for paragraphs |
-| Kinect Sign Translator | Reciprocal Sign-to-Speech/Text | 3D Motion Sensor | Tracked but not used for speech | Enables reciprocal communication |
 
 ## Repository Structure
 <pre>  
