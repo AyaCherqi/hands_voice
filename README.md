@@ -40,12 +40,13 @@ Steps:
 
 
 ## Proposed Models & Tools
-- Sign Recognition (Video → Text): Gemini processes video frames to recognize sign language gestures and directly converts them into text.
-- Prompt-based Emotion Conditioning: Gemini interprets natural language prompts (e.g., “sad tone”, “excited tone”) to control the emotion and style of the generated speech.
+- Sign Recognition (Video → Text): Gemini processes video frames to recognize sign language gestures and directly converts them into text. Due to Gemini’s current processing limitation of 24 FPS, we decided to slow down videos with higher frame rates to ensure accurate gesture recognition and alignment with the TTS module. 
+- Prompt-based Emotion Conditioning: Gemini interprets natural language prompts (e.g., “sad tone”, “excited tone”) to control the emotion and style of the generated speech. To achieve more precise and consistent emotion rendering in speech, we also decrease Gemini’s temperature parameter from 0.1 to 0.001, minimizing randomness in the generated audio output. These adjustments help us preserve both the linguistic content and the emotional expression in the final speech. 
 - Text-to-Speech (Text → Audio with Tone): Gemini generates expressive speech where pitch, rhythm, and energy are adapted to match the chosen emotion or style.
 - Multi-language Capability: Gemini supports multilingual input and output, enabling both sign-to-text and text-to-speech across multiple languages.
 - Unified Framework: Using Gemini for all steps ensures a single, integrated pipeline instead of relying on multiple separate models.
-- Deployment & Integration: A lightweight Flask interface connects video input and text prompts with Gemini’s outputs for real-time accessibility
+- Deployment & Integration: A lightweight Flask interface connects video input and text prompts with Gemini’s outputs for real-time accessibility. 
+
 
 ## Repository Structure
 <pre> 
