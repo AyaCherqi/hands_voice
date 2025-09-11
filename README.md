@@ -46,7 +46,6 @@ Steps:
 - Multi-language Capability: Gemini supports multilingual input and output, enabling both sign-to-text and text-to-speech across multiple languages.
 - Unified Framework: Using Gemini for all steps ensures a single, integrated pipeline instead of relying on multiple separate models.
 - Deployment & Integration: A lightweight Flask interface connects video input and text prompts with Gemini’s outputs for real-time accessibility
-...................................
 
 ## Repository Structure
 <pre> 
