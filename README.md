@@ -17,7 +17,7 @@ Human communication is inherently multimodal: we use gestures, text, voice, and 
 This allows not only translating sign language into text and speech, but also ensuring the spoken output carries the correct emotional tone.
 
 ## Proposed Methodology
-<img width="6088" height="2136" alt="Image" src="https://github.com/user-attachments/assets/628102fc-1d52-4fca-9a23-666315e317c5" />
+<img width="6088" height="1952" alt="Image" src="https://github.com/user-attachments/assets/d6adb543-18d1-42fe-81c1-0ea6a8010670" />
 We propose a multimodal pipeline that connects sign recognition with emotion-conditioned text-to-speech.
 Steps:
 
