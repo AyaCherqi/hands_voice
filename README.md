@@ -17,7 +17,7 @@ Human communication is inherently multimodal: we use gestures, text, voice, and 
 This allows not only translating sign language into text and speech, but also ensuring the spoken output carries the correct emotional tone.
 
 ## Proposed Methodology
-<img width="6088" height="1952" alt="Image" src="https://github.com/user-attachments/assets/d6adb543-18d1-42fe-81c1-0ea6a8010670" />
+<img width="6088" height="2272" alt="Image" src="https://github.com/user-attachments/assets/c374eae5-e18e-44e1-8576-00409f0cbae6" />
 We propose a multimodal pipeline that connects sign recognition with emotion-conditioned text-to-speech.
 Steps:
 
@@ -64,11 +64,7 @@ While these projects improved accessibility, they largely ignored emotional expr
 | Kinect Sign Translator | Reciprocal Sign-to-Speech/Text | 3D Motion Sensor | Tracked but not used for speech | Enables reciprocal communication |
 
 ## Repository Structure
-<pre> 
-├── data/ # Sign language datasets or collected samples 
-├── models/ # Trained sign recognition models 
-├── app.py # Main application 
-├── static/ # Assets (emojis, icons, voice references) 
-├── requirements.txt # Dependencies 
+<pre>  
+├── app.ipynb # Main code  
 └── README.md # Project documentation 
 </pre>
