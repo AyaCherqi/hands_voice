@@ -20,6 +20,7 @@ This allows not only translating sign language into text and speech, but also en
 <img width="6088" height="2136" alt="Image" src="https://github.com/user-attachments/assets/628102fc-1d52-4fca-9a23-666315e317c5" />
 We propose a multimodal pipeline that connects sign recognition with emotion-conditioned text-to-speech.
 Steps:
+
 1. Sign Language Recognition
    - Capture video input of sign language gestures.  
    - Recognize gestures using a trained model.  
