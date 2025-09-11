@@ -38,4 +38,10 @@ Steps:
 ********************
 
 ## Repository Structure
-<pre> ```bash ├── data/ # Sign language datasets or collected samples ├── models/ # Trained sign recognition models ├── app.py # Main application ├── static/ # Assets (emojis, icons, voice references) ├── requirements.txt # Dependencies └── README.md # Project documentation ``` </pre>
+<pre> ```bash 
+├── data/ # Sign language datasets or collected samples 
+├── models/ # Trained sign recognition models 
+├── app.py # Main application 
+├── static/ # Assets (emojis, icons, voice references) 
+├── requirements.txt # Dependencies 
+└── README.md # Project documentation ``` </pre>
