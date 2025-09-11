@@ -35,13 +35,16 @@ Steps:
 - The final speech sounds natural and expressive, reflecting both the signer’s words and intended emotion.
 
 ## Proposed Models & Tools
-********************
+...................................
 
 ## Repository Structure
-<pre> ```bash 
+<pre> 
+  ```
 ├── data/ # Sign language datasets or collected samples 
 ├── models/ # Trained sign recognition models 
 ├── app.py # Main application 
 ├── static/ # Assets (emojis, icons, voice references) 
 ├── requirements.txt # Dependencies 
-└── README.md # Project documentation ``` </pre>
+└── README.md # Project documentation 
+  ``` 
+</pre>
