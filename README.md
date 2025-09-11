@@ -13,7 +13,6 @@ Thus, there is a **gap** in current solutions: how to preserve emotions when con
 
 
 ## Proposed Methodology
-<img width="6088" height="2272" alt="Image" src="https://github.com/user-attachments/assets/c374eae5-e18e-44e1-8576-00409f0cbae6" />
 We propose a multimodal pipeline that connects sign recognition with emotion-conditioned text-to-speech.
 Steps:
 
@@ -34,6 +33,7 @@ Steps:
    - The final speech is natural, expressive, and consistent with the signer’s intended meaning.
    - The pipeline ensures both linguistic content (from sign) and emotional intent (from prompt) are preserved.
 
+<img width="6088" height="2272" alt="Image" src="https://github.com/user-attachments/assets/c374eae5-e18e-44e1-8576-00409f0cbae6" />
 
 
 ## Proposed Models & Tools
