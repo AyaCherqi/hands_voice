@@ -23,14 +23,17 @@ Steps:
 1. Sign Language Recognition
    - Capture video input of sign language gestures.  
    - Recognize gestures using a trained model.  
-   - Convert gestures into text output.  
+   - Convert gestures into text output.
+   
 2. Emotion Selection with Voice Reference  
    - The user selects an emoji representing an emotion (e.g., happy, sad, scared).  
    - Each emoji is linked to a short voice reference that carries the tone.  
-   - The system extracts tone features (pitch, energy, rhythm).  
+   - The system extracts tone features (pitch, energy, rhythm).
+   
 3. Text-to-Speech (Conditioned on Emotion)
    - The recognized text is passed into a TTS model.  
-   - The text-to-speech is conditioned by the emotion reference voice sample, ensuring the output is consistent with the chosen tone.  
+   - The text-to-speech is conditioned by the emotion reference voice sample, ensuring the output is consistent with the chosen tone.
+     
 4. Speech Output with Emotion
    - The final speech sounds natural and expressive, reflecting both the signer’s words and intended emotion.  
 
