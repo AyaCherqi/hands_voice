@@ -70,3 +70,16 @@ While these projects improved accessibility, they largely ignored emotional expr
 | MyVoice | Sign-to-Text Captioning | End-to-End Vision Model | None | Generates captions for paragraphs |
 | Kinect Sign Translator | Reciprocal Sign-to-Speech/Text | 3D Motion Sensor | Tracked but not used for speech | Enables reciprocal communication |
 
+## Authors
+
+- **Zaynab Raounak** – Engineering Student, *Ecole Centrale Casablanca (ECC)*  
+  [LinkedIn](https://www.linkedin.com/in/zaynab-raounak-2728a0208)
+
+- **Aya Cherqi** – Engineering Student, *Université Internationale de Rabat (UIR)*  
+  [LinkedIn](https://www.linkedin.com/in/aya-cherqi-b8b023313/)
+
+- **Zainab Malik** – PhD Student, *Yildiz Technical University*  
+  [LinkedIn](https://www.linkedin.com/in/zainab-malik-731862120/)
+
+- **Oumaima El Miayar** – PhD Student, *Ecole Mohammedia des Ingénieurs (EMI)*  
+  [LinkedIn](https://www.linkedin.com/in/oumaima-elmiayar/)
