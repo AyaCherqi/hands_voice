@@ -9,7 +9,7 @@ Thus, there is a **gap** in current solutions: how to preserve emotions when con
 
 
 ## Demo
-<img width="572" height="368" alt="Image" src="https://github.com/user-attachments/assets/b9bb8871-a5d6-4360-a1ac-66b719f1c6bf" />
+<img width="557" height="374" alt="Image" src="https://github.com/user-attachments/assets/64c10fd9-9bbc-4742-99a2-5d87fb31150d" />
 
 
 ## Proposed Methodology
