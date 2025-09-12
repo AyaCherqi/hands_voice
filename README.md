@@ -1,11 +1,13 @@
 # HandsVoice: Sign Language to Emotion-Aware Speech System
 
 ## Introduction
-Sign language translators often stop at sign-to-text or sign-to-speech conversion. However, traditional speech synthesis is flat and emotionless, which can cause misunderstandings or fail to capture the intent and feeling of the signer.
-For example:
-- Saying “I need help” in a sad tone vs. angry tone conveys different urgency.
-- Saying “I’m fine” in a cheerful tone vs. tired tone changes the meaning entirely.
-Thus, there is a **gap** in current solutions: how to preserve emotions when converting sign language to speech.
+Sign language translators often stop at sign-to-text or sign-to-speech conversion. However, traditional speech synthesis is flat and emotionless, which can cause misunderstandings or fail to capture the intent and feeling of the signer. For example:
+
+- Saying “I need help” in a sad tone vs. angry tone conveys different urgency.  
+- Saying “I’m fine” in a cheerful tone vs. tired tone changes the meaning entirely.  
+
+Thus, there is a gap in current solutions: how to preserve emotions when converting sign language to speech. HandsVoice addresses this challenge, with a particular focus on **Moroccan Sign Language (MSL) speakers**, a community often overlooked in assistive communication technologies.
+
 
 
 ## Demo
